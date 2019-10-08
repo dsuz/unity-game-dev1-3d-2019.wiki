@@ -131,3 +131,5 @@
   - Root Motion
 - Animation (Motion)
   - プレビューの見方
+
+今回の内容については mecanim animator controller で検索するとよい。『Unity の教科書』では「6-6 アニメーションについて学ぼう」に説明がある。

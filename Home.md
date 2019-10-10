@@ -1,8 +1,8 @@
 Unity 3D ゲーム制作
 
 - 第3ターム
-    - [[3rd term 1st week]]
-    - [[3rd term 2nd week]]
+    - [[3rd term 1st week]] - シーンにオブジェクトを配置する/3D Game Kit Lite を使う
+    - [[3rd term 2nd week]] - Rigidbody によるキャラクターの操作/Mecanim (Animator Controller)
     - [[3rd term 3rd week]]
     - [[3rd term 4th week]]
     - [[3rd term 5th week]]

@@ -14,7 +14,7 @@
 3. [SDユニティちゃん 3Dモデルデータ](http://unity-chan.com/download/releaseNote.php?id=SDUnityChan) の <u>Ver 1.01</u> をダウンロードし、インポートする
    - このデータをインポートすると以下のコンパイル エラーが出るので、該当行をコメントアウトもしくは削除する
    - `Assets\UnityChan\Scripts\AutoBlinkforSD.cs(8,23): error CS0234: The type or namespace name 'Policy' does not exist in the namespace 'System.Security' (are you missing an assembly reference?)`
-4. 2nd_week_completed.unitypackage をダウンロードし、インポートする
+4. [2nd_week_completed.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/master/UnityPackages/2nd_week_completed.unitypackage) をダウンロードし、インポートする
 
 # 今週の準備
 

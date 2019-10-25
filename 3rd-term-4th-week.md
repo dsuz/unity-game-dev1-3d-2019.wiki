@@ -56,7 +56,7 @@
   - Fade - オブジェクトが反射していても透明度を設定できる
   - Cutout - 透明と不透明のみで、半透明がないモード
 
-まずはデフォルトの Opeque モードで Albedo, Metalic/Smoothness を操作して見た目を変えてみる。次に Transparent モードに変えて、透明度を変えてみて、透明だったり半透明になることを確かめる。
+まずはデフォルトの Opaque モードで Albedo, Metalic/Smoothness を操作して見た目を変えてみる。次に Transparent モードに変えて、透明度を変えてみて、透明だったり半透明になることを確かめる。
 
 ### 参考
 

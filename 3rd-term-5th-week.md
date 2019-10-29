@@ -219,7 +219,7 @@ Navigation の Drop Height を設定することで、「飛び降りること�
 
 # その他の参考情報
 
-- [静的ゲ ームオブジェクト - Unity マニュアル](https://docs.unity3d.com/ja/2019.1/Manual/StaticObjects.html)
+- [静的ゲームオブジェクト - Unity マニュアル](https://docs.unity3d.com/ja/2019.1/Manual/StaticObjects.html)
   - オブジェクトの Static 設定について説明されている
 - [障害物を動的に追加してルートを更新する](http://tsubakit1.hateblo.jp/entry/2015/07/07/232933)
   - Navmesh Obstacle コンポーネントを追加することで、「移動するオブジェクトを Navmesh Agent に避けさせる」ことができる

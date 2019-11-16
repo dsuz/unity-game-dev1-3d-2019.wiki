@@ -40,7 +40,7 @@
 4. 攻撃処理に Animation Event を使っている
 5. カメラがプレイヤーを追尾するのに Cinemachine を使っている
 
-※）Raycast は使っていない
+※）カメラから飛ばす Raycast は使っていない
 
 # さらに学ぶために
 

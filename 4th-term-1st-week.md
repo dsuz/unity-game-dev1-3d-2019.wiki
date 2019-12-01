@@ -89,7 +89,7 @@ Emission モジュールでは Particle の放出量を決める。
 
 - Rate over Time: 時間当たりの放出数
 - Rate over Distance: 移動距離当たりの放出量
-- Busts: Time, Count, Cycles, Interval で「どのタイミングで」「いくつのパーティクルを」「何回」「どれくらいの間隔で」放出するか決める。なお Interval を 0.02 より小さくすると、放出されるパーティクルが少なくなる
+- Bursts: Time, Count, Cycles, Interval で「どのタイミングで」「いくつのパーティクルを」「何回」「どれくらいの間隔で」放出するか決める。なお Interval を 0.02 より小さくすると、放出されるパーティクルが少なくなる
 
 [全てのプロパティ](https://docs.unity3d.com/ja/current/Manual/PartSysEmissionModule.html)
 
@@ -126,7 +126,7 @@ Size over Lifetime モジュールでは時間（寿命）経過に伴ってパ�
 
 パーティクルの形、マテリアル、表示順などをパーティクルそのものの表示に影響する。
 
-- Remder Mode: Billboard ではそのまま表示する。Stretched Billboard では延ばして表示する。
+- Render Mode: Billboard ではそのまま表示する。Stretched Billboard では延ばして表示する。
 - Material: パーティクルにマテリアルを指定する
 - Pivot: パーティクルの位置をずらす軸を設定する
 

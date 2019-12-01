@@ -34,7 +34,7 @@
 
 # どのようなエフェクトがあるか見る
 
-/Assets/Standard Assets/ParticleSystems/Prefabs/ 以下にあるプレハブを表示させてみる。なお、これらのエフェクトは [Standard Assets](https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-for-unity-2017-3-32351) に含まれている。
+/Assets/Standard Assets/ParticleSystems/Prefabs/ 以下にあるプレハブを表示させてみる。なお、これらのエフェクトは [Standard Assets](https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-for-unity-2017-3-32351) に含まれている。Standard Assets にはパーティクルを使って動作するシーンも含まれているので一度は触ってみましょう。
 
 # 設定の基本（Main モジュール）
 

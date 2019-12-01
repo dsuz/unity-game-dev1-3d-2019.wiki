@@ -11,6 +11,8 @@
 - [Standard Assets - Particles.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/master/UnityPackages/Standard%20Assets%20-%20Particles.unitypackage)
 - [その他のアセット（素材）](https://github.com/dsuz/3rd-term-3d-game/raw/11th-week/unitypackages/ParticleEffectResources.unitypackage)
 
+ない人は新規にプロジェクトを作り、パッケージをダウンロード・インポートします。
+
 # Particle Effect を表示させる
 
 1. 新しいシーンを作る

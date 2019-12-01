@@ -9,7 +9,7 @@ Unity 3D ゲーム制作
     - [[3rd term 6th week]] - カメラに合わせた方向に移動する/アニメーションイベント/Particle System/武器を持たせる
         - [[3rd term extra]] - 上記の機能を組み合わせたデモゲーム
 - 第4ターム
-    - [[4th term 1st week]]
+    - [[4th term 1st week]] - Particle System
     - [[4th term 2nd week]]
     - [[4th term 3rd week]]
     - [[4th term 4th week]]

@@ -184,4 +184,7 @@ Post Processing を使ってエフェクトを追加するには：
 今回使ったパッケージは、"Post Processing Stack v2" と呼ばれています。v2 というからには Version 1 がありましたし、同様の機能がそれ以前は Image Effect として提供されていました（現在は Legacy Image Effect と呼ばれ、使用不可になっています）。Post Processing Stack v2 はそれらとは内容がかなり変わっているので、検索する場合は v2 の情報であることに注意が必要です。
 
 - [Post Processing パッケージの公式マニュアル（英語）](https://docs.unity3d.com/Packages/com.unity.postprocessing@2.1/manual/index.html)
-- [UnityのPostProcessing機能のV2について](https://gametukurikata.com/effect/postprocessingv2)
+- [Post Processing Stack V2の効果をスクリプトから動的に変更する](https://indie-du.com/entry/2019/03/06/190000)
+- [PostProcessingStack V2のパラメータをTimelineで動的に制御したい](https://qiita.com/Maron_Vtuber/items/a60310779d0b790034a4)
+- [Unity ルックデヴ講座 Post Processing Stack v2編](https://gaprot.jp/2018/08/01/unity-lookdev-post-processing-stack-v2/) - 各パラメータの説明がある
+- [UnityのPostProcessing機能のV2について](https://gametukurikata.com/effect/postprocessingv2) - 各パラメータの説明がある

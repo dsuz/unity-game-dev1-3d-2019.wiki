@@ -7,7 +7,7 @@
 以下のようにして、Post Processing パッケージのインポートと、簡単な FPS をセットアップする。
 
 1. Package Manager から Post Processing と Cinemachine をインポートする
-   - Post Processing は Unity 2019.1 の場合は 2.1.7 (verified の最新バージョン)を使う
+   - Post Processing は 2.1.7 (verified の最新バージョン)を使う
 2. Asset Store から [Free LowPoly SciFi](https://assetstore.unity.com/packages/3d/environments/sci-fi/free-lowpoly-scifi-110070) 297.8KB をインポートする
 3. [PlayerPrefab.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/4455b38324679294a6e5bc0e7a64e3d0f5aeb908/UnityPackages/PlayerPrefab.unitypackage) をインポートする
 4. Free LowPoly SciFi アセットに含まれている DemoScene シーンを duplicate (Ctrl+D) して、複製したシーンを開く
@@ -21,7 +21,7 @@
 8. これで実行すると、FPS の挙動になる
    - WASD で前後左右に移動、Space でジャンプ、マウスで視点移動ができる
 9. FPS なので Camera の Field of View を 75 くらいに設定しておくと見やすくなる
-   - ![](https://user-images.githubusercontent.com/4126881/73268504-68079180-421e-11ea-8869-aed535aab4ef.png)
+   - ![](https://user-images.githubusercontent.com/4126881/73271818-a43df080-4224-11ea-9a19-e4dc9185bde5.png)
 
 # エフェクトを加える
 
@@ -61,7 +61,7 @@ Post Processing を使ってエフェクトを追加するには、少なくと�
 
 ## 補足
 
-Depth Of Field は「被写界深度」と訳され、「焦点が合っているところ以外はぼやかす」というエフェクトである。
+Depth Of Field は「被写界深度」と訳され、「焦点が合っているところ以外はぼかす」というエフェクトである。
 
 Post Process Layer コンポーネントの Layer に対して警告が出ている。通常は対象のレイヤーを Default にはしない。Post Processing などと名付けたレイヤーを作ってそこに Post Process Volume コンポーネントを追加したオブジェクトを所属させ、Post Process Layer コンポーネントの Layer にそのレイヤーを指定する。これはパフォーマンス向上のために設定する。
 

@@ -188,3 +188,11 @@ Post Processing を使ってエフェクトを追加するには：
 - [PostProcessingStack V2のパラメータをTimelineで動的に制御したい](https://qiita.com/Maron_Vtuber/items/a60310779d0b790034a4)
 - [Unity ルックデヴ講座 Post Processing Stack v2編](https://gaprot.jp/2018/08/01/unity-lookdev-post-processing-stack-v2/) - 各パラメータの説明がある
 - [UnityのPostProcessing機能のV2について](https://gametukurikata.com/effect/postprocessingv2) - 各パラメータの説明がある
+
+# おまけ
+
+[FPS.unitypackage](https://github.com/dsuz/unity-game-dev1-3d-2019/raw/master/UnityPackages/FPS.unitypackage) をインポートして Drum というプレハブをシーンに配置し、実行して Drum を撃つとダメージを与えて Drum は吹き飛ぶ。これは基本的な FPS を作り方のサンプルとなっている。
+
+## 注意
+
+PlayerPrefab には ShootController を追加している。実行しても照準が表示されない場合は、プレハブと GameObject の関連性が切断されている可能性がある。その場合は PlayerPrefab の GameObject を一度削除し、あらためてプレハブを配置しなおすとよい。

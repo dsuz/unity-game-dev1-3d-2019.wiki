@@ -14,4 +14,4 @@ Unity 3D ゲーム制作
     - [[4th term 3rd week]] - ProBuilder
     - [[4th term 4th week]] - Timeline
     - [[4th term 5th week]] - Post Processing Stack
-    - [[4th term 6th week]]
+    - [[4th term 6th week]] - 審査会に向けて

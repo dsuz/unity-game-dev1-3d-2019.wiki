@@ -102,8 +102,6 @@ Punch の他に使われている Idle/Run/Jump の Animation は Read-Only と�
    - 以下のように当たり判定の発生タイミングを調べられる
    - ![](https://user-images.githubusercontent.com/4126881/68214913-a88daf80-0021-11ea-8536-feacd5a1d22a.gif)
 
-   [Unity ゲームエフェクト マスターガイド](https://gihyo.jp/book/2019/978-4-297-10681-2)
-
 ## 参考
 
 - [アニメーションイベントの使用 - Unity マニュアル](https://docs.unity3d.com/ja/2019.1/Manual/animeditor-AnimationEvents.html)

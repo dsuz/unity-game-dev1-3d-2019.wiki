@@ -150,7 +150,7 @@ Size over Lifetime モジュールでは時間（寿命）経過に伴ってパ�
 
 1. 上記の例では Explosion プレハブを使っている
 2. Sphere が Plane に衝突したら、プレハブを生成して Sphere を破棄している
-
+<!--
 # Hit Effect を作る
 
 ここまで学んだものを使って攻撃のヒットエフェクトを作る。
@@ -244,7 +244,7 @@ Size over Lifetime モジュールでは時間（寿命）経過に伴ってパ�
    - ![](https://user-images.githubusercontent.com/4126881/69916484-d6d6a180-149e-11ea-85bc-b61b785d60af.gif)
 5. 各オブジェクトの親子関係を設定し、レーザーが射出する位置にキラキラを置くようにする
    - ![](https://user-images.githubusercontent.com/4126881/69916513-21f0b480-149f-11ea-8f12-190694c2ff06.gif)
-
+/-->
 # 使えるアセットなど
 
 - [Unity Particle Pack](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-particle-pack-127325) - 公式のパーティクルセット
